@@ -136,11 +136,7 @@ const addUser = () => {
 };
 
 const printUsers = () => console.table(users);
-
-addUser();
-addUser();
-addUser();
-printUsers();
+addUser(); addUser(); addUser(); printUsers();
 ```
 
 **Do zrobienia:**

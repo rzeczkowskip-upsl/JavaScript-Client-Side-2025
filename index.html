@@ -7,14 +7,65 @@
     <title>vite</title>
   </head>
   <body>
-    <form id="myform">
-      <label for="name">Name</label>
-      <input id="name" type="text" name="name" />
-      <label for="email">Email</label>
-      <input id="email" type="email" name="email" />
-      <input type="text" pattern="[A-Za-z]+" />
+  <div id="parent">
+    <button id="child">Kliknij</button>
+  </div>
 
-      <button type="submit">Submit</button>
+  <button id="confirm-age">Confirm age</button>
+
+  <dialog id="age-dialog">
+  <button autofocus>Close</button>
+  <p>This modal dialog has a groovy backdrop!</p>
+</dialog>
+
+
+  <div id="users-list"></div>
+    <form id="contactForm">
+      <div>
+        <label>
+          Imię:
+          <input type="text" name="name" />
+        </label>
+        <div class="errors" data-input="name"></div>
+      </div>
+
+      <div>
+        <label>
+          Email:
+          <input type="email" name="email" />
+        </label>
+        <div class="errors" data-input="email"></div>
+
+      </div>
+
+      <div>
+        <label>
+          Age:
+          <input type="number" name="age" />
+        </label>
+        <div class="errors" data-input="age"></div>
+
+      </div>
+
+      <div>
+        <label>
+          Phone:
+          <input type="text" name="phone" />
+        </label>
+        <div class="errors" data-input="phone"></div>
+
+      </div>
+
+      <div>
+        <label>
+          Wiadomość:
+          <textarea name="message"></textarea>
+        </label>
+        <div class="errors" data-input="message"></div>
+
+      </div>
+
+      <button type="submit">Wyślij</button>
     </form>
     <script type="module" src="/src/main.js"></script>
   </body>

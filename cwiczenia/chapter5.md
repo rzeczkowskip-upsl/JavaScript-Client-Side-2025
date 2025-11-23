@@ -102,4 +102,7 @@ Dodać możliwość:
 
 - usuwania użytkownika (z potwierdzeniem confirm/dialog)
 - kliknięcia elementu, by pokazać szczegóły (ID, email)
+
+Opcja
+
 - dodania wizualnego feedbacku (hover, active)
