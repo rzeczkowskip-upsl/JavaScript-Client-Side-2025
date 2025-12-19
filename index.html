@@ -7,19 +7,13 @@
     <title>vite</title>
   </head>
   <body>
-  <div id="parent">
-    <button id="child">Kliknij</button>
-  </div>
+    <div id="users-list"></div>
 
-  <button id="confirm-age">Confirm age</button>
+    <dialog id="user-details-dialog">
+      <button autofocus id="user-details-dialog-close">Close</button>
+      <div id="user-details-dialog-container"></div>
+    </dialog>
 
-  <dialog id="age-dialog">
-  <button autofocus>Close</button>
-  <p>This modal dialog has a groovy backdrop!</p>
-</dialog>
-
-
-  <div id="users-list"></div>
     <form id="contactForm">
       <div>
         <label>
