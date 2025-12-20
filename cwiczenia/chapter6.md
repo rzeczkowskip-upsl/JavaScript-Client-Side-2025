@@ -62,6 +62,8 @@ class User {
 }
 ```
 
+Wydziel pozostałe funkcje, które pasują do klasy User.
+
 ## Cwiczenie 3 – Mini-projekt: User Manager
 
 Budujemy na podstawie projektu z zajęć 5.
