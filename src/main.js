@@ -18,4 +18,7 @@ import './style.css';
 // import './chapter5/e54-dialog.js';
 // import './chapter5/e55-full-form.js';
 
-import './chapter6/e6-full-form.js';
+// import './chapter6/e6-full-form.js';
+
+// import './chapter7/e7-error-handling.js';
+import './chapter7/e71-demo.js';
