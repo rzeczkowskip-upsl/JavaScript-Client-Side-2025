@@ -2,15 +2,17 @@ import { User } from './user.js';
 import { UserManager } from './user-manager.js';
 
 const form = document.querySelector('#contactForm');
+const usersListContainer = document.querySelector('#users-list');
+const userDetailsDialog = document.getElementById('user-details-dialog');
+const userDetailsContainer = userDetailsDialog.querySelector(
+  '#user-details-dialog-container',
+);
 
 const userManager = new UserManager();
-userManager.addUser(new User('John', 'john@example.com', '', 100, '123123123'));
-
-const usersListContainer = document.querySelector('#users-list');
 
 const redrawUsersList = () => {
   usersListContainer.innerHTML = userManager.getUserListHtml();
-}; // rerender users html ul tag
+};
 
 form.addEventListener('submit', (e) => {
   e.preventDefault();
@@ -22,25 +24,22 @@ form.addEventListener('submit', (e) => {
     .querySelectorAll(`.errors[data-input]`)
     .forEach((el) => (el.innerHTML = ''));
 
-  if (validationErrors.length === 0) {
-    userManager.addUser(maybeUser);
-    form.reset();
-    redrawUsersList();
+  if (validationErrors.length > 0) {
+    validationErrors.forEach(([input, error]) => {
+      const errorContainer = document.querySelector(
+        `.errors[data-input="${input}"]`,
+      );
+      errorContainer.innerHTML = `${errorContainer.innerHTML}<p>${error}</p>`;
+    });
     return;
   }
 
-  validationErrors.forEach(([input, error]) => {
-    const errorContainer = document.querySelector(
-      `.errors[data-input="${input}"]`,
-    );
-    errorContainer.innerHTML = `${errorContainer.innerHTML}<p>${error}</p>`;
-  });
+  userManager.addUser(maybeUser);
+  form.reset();
+  redrawUsersList();
 });
 
-const userDetailsDialog = document.getElementById('user-details-dialog');
-const userDetailsContainer = userDetailsDialog.querySelector(
-  '#user-details-dialog-container',
-);
+// dialog control
 userDetailsDialog
   .querySelector('#user-details-dialog-close')
   .addEventListener('click', () => {
@@ -64,5 +63,3 @@ usersListContainer.addEventListener('click', (e) => {
     redrawUsersList();
   }
 });
-
-redrawUsersList();
