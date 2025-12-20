@@ -16,4 +16,6 @@ import './style.css';
 // import './chapter5/e53-parent-child-event.js';
 // import './chapter5/e54-confirm-prompt-alert.js';
 // import './chapter5/e54-dialog.js';
-import './chapter5/e55-full-form.js';
+// import './chapter5/e55-full-form.js';
+
+import './chapter6/e6-full-form.js';
