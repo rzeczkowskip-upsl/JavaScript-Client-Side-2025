@@ -3,7 +3,7 @@
 Twoim zadaniem jest stworzenie prostej aplikacji TODO w czystym JavaScript (bez frameworków).
 Aplikacja ma umożliwiać zarządzanie listą zadań wraz z datą utworzenia, statusem wykonania oraz opcjonalnym opisem.
 
-**Termin złożenia pracy:** 4 lutego 2025 23:59:59.
+**Termin złożenia pracy:** 4 lutego 2026 23:59:59.
 
 ## Wymagania funkcjonalne
 
